@@ -1,6 +1,8 @@
 // 0단계 확인용: 장학공지 1쪽을 읽어 글 번호, 올린 시각, 제목만 출력한다.
 // 응답에는 작성자 등 다른 정보도 들어 있으므로 통째로 출력하지 않는다.
 
+import { describeError } from "../collector/errors.ts";
+
 const LIST_URL =
   "https://www.sogang.ac.kr/api/api/v1/mainKo/BbsData/boardList?pageNum=1&pageSize=16&bbsConfigFk=141";
 
@@ -47,16 +49,7 @@ async function main() {
   }
 }
 
-// 학교 서버는 중간 인증서를 보내지 않는다. 그래서 package.json에서 NODE_EXTRA_CA_CERTS로
-// certs/sectigo-ov-r36.pem을 채워 준다. 인증서 검증은 끄지 않는다.
-main().catch((error: Error & { cause?: { code?: string } }) => {
-  const code = error.cause?.code ?? "";
-  if (/CERT|SIGNATURE|ALTNAME/.test(code)) {
-    console.error(
-      `인증서 오류: ${code}. 해외 접속 차단이 아니다. 학교 인증서의 만료일과 발급 기관이 바뀌었는지, certs/의 중간 인증서가 맞는지 확인한다.`,
-    );
-  } else {
-    console.error(`수집 실패: ${error.message}${code ? ` (${code})` : ""}`);
-  }
+main().catch((error: unknown) => {
+  console.error(describeError(error));
   process.exitCode = 1;
 });
