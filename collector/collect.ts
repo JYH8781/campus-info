@@ -34,6 +34,7 @@ function applyOverride(notice: Notice, override: Override): Notice {
     next.date_source = "manual";
     next.needs_review = false;
     next.review_reason = null;
+    next.closed_after = null;
   }
   return next;
 }

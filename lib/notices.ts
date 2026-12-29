@@ -14,6 +14,6 @@ export const updatedAt = collected.updated_at;
 /** 목록에 필요한 값만 보낸다. 확인 필요 이유(review_reason)는 화면에 내보내지 않는다. */
 export const listItems: Item[] = notices
   .filter((n) => !n.removed)
-  .map(({ id, category, subcategory, title, department, posted_at, start_date, end_date, date_kind, amount_text, aid_types, target_text, url }) => ({
-    id, category, subcategory, title, department, posted_at, start_date, end_date, date_kind, amount_text, aid_types, target_text, url,
+  .map(({ id, category, subcategory, title, department, posted_at, start_date, end_date, date_kind, closed_after, amount_text, aid_types, target_text, url }) => ({
+    id, category, subcategory, title, department, posted_at, start_date, end_date, date_kind, closed_after, amount_text, aid_types, target_text, url,
   }));

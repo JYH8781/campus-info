@@ -4,7 +4,7 @@ import { daysUntil, endOfWeek, monthDayWeekday } from "./time.ts";
 
 export type Item = Pick<
   Notice,
-  "id" | "category" | "subcategory" | "title" | "department" | "posted_at" | "start_date" | "end_date" | "date_kind" | "amount_text" | "aid_types" | "target_text" | "url"
+  "id" | "category" | "subcategory" | "title" | "department" | "posted_at" | "start_date" | "end_date" | "date_kind" | "closed_after" | "amount_text" | "aid_types" | "target_text" | "url"
 >;
 
 export type Tab = "all" | Notice["category"];
@@ -24,7 +24,10 @@ export function kindOf(subcategory: string | null): Exclude<Kind, "all"> {
   return "기타";
 }
 
-export const isPast = (item: Item, today: string) => item.end_date !== null && item.end_date < today;
+/** 끝난 것이 확실한 날. 날짜가 서로 다른 글은 후보 중 가장 늦은 날을 쓴다. */
+const closingDate = (item: Item) => item.end_date ?? item.closed_after;
+
+export const isPast = (item: Item, today: string) => (closingDate(item) ?? today) < today;
 
 const normalize = (text: string) => text.toLowerCase().replace(/\s+/g, "");
 
@@ -66,15 +69,15 @@ export function groupItems(items: Item[], sort: Filters["sort"], today: string):
   const sunday = endOfWeek(today);
   const groups: Record<"week" | "later" | "unknown" | "past", Item[]> = { week: [], later: [], unknown: [], past: [] };
   for (const item of latest) {
-    if (!item.end_date) groups.unknown.push(item);
-    else if (isPast(item, today)) groups.past.push(item);
+    if (isPast(item, today)) groups.past.push(item);
+    else if (!item.end_date) groups.unknown.push(item);
     else if (item.date_kind === "deadline" && item.end_date <= sunday) groups.week.push(item);
     else groups.later.push(item);
   }
   const soonest = (a: Item, b: Item) => sortDate(a, today).localeCompare(sortDate(b, today));
   groups.week.sort(soonest);
   groups.later.sort(soonest);
-  groups.past.sort((a, b) => (b.end_date ?? "").localeCompare(a.end_date ?? ""));
+  groups.past.sort((a, b) => (closingDate(b) ?? "").localeCompare(closingDate(a) ?? ""));
 
   const result: Group[] = [
     { key: "week", title: "이번 주 마감", items: groups.week },
@@ -87,9 +90,10 @@ export function groupItems(items: Item[], sort: Filters["sort"], today: string):
 
 /** 날짜 자리에 크게 보이는 말. today가 없으면(자바스크립트가 돌기 전) 남은 날 대신 비워 둔다. */
 export function remaining(item: Item, today: string | null): { text: string; urgent: boolean } | null {
-  if (!item.end_date || !today) return null;
+  if (!today) return null;
   const isEvent = item.date_kind === "event";
-  if (item.end_date < today) return { text: isEvent ? "끝남" : "마감 지남", urgent: false };
+  if (isPast(item, today)) return { text: isEvent ? "끝남" : "마감 지남", urgent: false };
+  if (!item.end_date) return null;
   if (isEvent && (item.start_date ?? item.end_date) <= today) {
     return { text: item.end_date === today ? "오늘" : "진행 중", urgent: false };
   }

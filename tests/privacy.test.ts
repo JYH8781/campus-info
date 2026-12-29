@@ -7,7 +7,7 @@ import { hasContact } from "../collector/privacy.ts";
 const ALLOWED = [
   "id", "school", "source", "category", "subcategory", "title", "department", "posted_at", "start_date", "end_date",
   "date_kind", "date_source", "amount_text", "aid_types", "target_text", "how_to_apply", "summary", "image_only",
-  "needs_review", "review_reason", "removed", "url", "content_hash",
+  "needs_review", "review_reason", "closed_after", "removed", "url", "content_hash",
 ];
 
 test("연락처 모양을 알아본다", () => {

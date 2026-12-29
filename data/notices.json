@@ -16,6 +16,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -41,6 +42,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "봉사장학금 300만원",
       "aid_types": [],
       "target_text": null,
@@ -66,6 +68,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 전액",
       "aid_types": [
         "tuition"
@@ -93,6 +96,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 전액 및 학업장려금 연 200만원",
       "aid_types": [
         "tuition",
@@ -121,6 +125,7 @@
       "date_source": "manual",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "학업장려금 150만원",
       "aid_types": [
         "living"
@@ -148,6 +153,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "학업장려금 150만원",
       "aid_types": [
         "living"
@@ -175,6 +181,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "학업장려금 최대 500만원",
       "aid_types": [
         "living"
@@ -202,6 +209,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "거주비 전액 무료",
       "aid_types": [
         "living"
@@ -229,6 +237,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 연 600만원",
       "aid_types": [
         "living"
@@ -256,6 +265,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 전액",
       "aid_types": [
         "tuition"
@@ -283,6 +293,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 전액 및 학업장려비",
       "aid_types": [
         "tuition",
@@ -311,6 +322,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 400만원",
       "aid_types": [
         "living"
@@ -338,6 +350,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 200만원",
       "aid_types": [
         "living"
@@ -365,6 +378,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 전액",
       "aid_types": [
         "tuition"
@@ -392,6 +406,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 최대 500만원 및 학업보조금 월 50만원",
       "aid_types": [
         "tuition",
@@ -420,6 +435,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 및 성장지원금 200만원",
       "aid_types": [
         "tuition"
@@ -447,6 +463,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 400만원",
       "aid_types": [
         "living"
@@ -474,6 +491,7 @@
       "date_source": "manual",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 400만원",
       "aid_types": [
         "living"
@@ -501,6 +519,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 최대 150만원",
       "aid_types": [
         "tuition"
@@ -528,6 +547,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -553,6 +573,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -578,6 +599,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -603,6 +625,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -628,6 +651,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 300만원",
       "aid_types": [
         "tuition"
@@ -655,6 +679,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -680,6 +705,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -705,6 +731,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 월 최대 200만원",
       "aid_types": [
         "living"
@@ -732,6 +759,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -757,6 +785,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "학업장려금 100만원",
       "aid_types": [
         "living"
@@ -784,6 +813,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "장학금 200만원",
       "aid_types": [],
       "target_text": null,
@@ -809,6 +839,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 연 500만원",
       "aid_types": [
         "living"
@@ -836,6 +867,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "멘토링비 최대 400만원",
       "aid_types": [],
       "target_text": null,
@@ -861,6 +893,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 및 학습보조금 50만원",
       "aid_types": [
         "tuition"
@@ -888,6 +921,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 연 800만원",
       "aid_types": [
         "living"
@@ -915,6 +949,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 연 300만원",
       "aid_types": [
         "living"
@@ -942,6 +977,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "최대 30만엔",
       "aid_types": [],
       "target_text": null,
@@ -967,6 +1003,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -992,6 +1029,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1017,6 +1055,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 500만원",
       "aid_types": [
         "living"
@@ -1044,6 +1083,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 전액 및 학업장려금 250만원",
       "aid_types": [
         "tuition",
@@ -1072,6 +1112,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 300만원",
       "aid_types": [
         "living"
@@ -1099,6 +1140,7 @@
       "date_source": "title",
       "needs_review": true,
       "review_reason": "제목에 시작일만 있다. 학교 필드 2026-12-31",
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1124,6 +1166,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1149,6 +1192,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1174,6 +1218,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1199,6 +1244,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1224,6 +1270,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1249,6 +1296,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 400만원",
       "aid_types": [
         "living"
@@ -1276,6 +1324,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1301,6 +1350,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "장학금 100만원",
       "aid_types": [],
       "target_text": null,
@@ -1326,6 +1376,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1351,6 +1402,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 및 자기개발비, 교환학생 장학금",
       "aid_types": [
         "tuition"
@@ -1378,6 +1430,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "학업장려금 130만원",
       "aid_types": [
         "living"
@@ -1405,6 +1458,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1430,6 +1484,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금전액+학업보조비",
       "aid_types": [
         "tuition",
@@ -1458,6 +1513,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1483,6 +1539,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "장학금 연 800만원",
       "aid_types": [],
       "target_text": null,
@@ -1508,6 +1565,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1533,6 +1591,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1558,6 +1617,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1583,6 +1643,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "장학금 최대 800만원",
       "aid_types": [],
       "target_text": null,
@@ -1608,6 +1669,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1633,6 +1695,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1658,6 +1721,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 전액 or 학업장려금 400만원",
       "aid_types": [
         "tuition",
@@ -1686,6 +1750,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1711,6 +1776,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1736,6 +1802,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1761,6 +1828,7 @@
       "date_source": "none",
       "needs_review": true,
       "review_reason": "제목 2026-11-30, 학교 필드 2026-12-07",
+      "closed_after": "2026-12-07",
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1786,6 +1854,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1811,6 +1880,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1836,6 +1906,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "최대 100만원",
       "aid_types": [],
       "target_text": null,
@@ -1861,6 +1932,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "학업보조비 100만원",
       "aid_types": [
         "living"
@@ -1888,6 +1960,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1913,6 +1986,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1938,6 +2012,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -1963,6 +2038,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 최대 100만원",
       "aid_types": [
         "tuition"
@@ -1990,6 +2066,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2015,6 +2092,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 or 생활비 연 400만원",
       "aid_types": [
         "tuition",
@@ -2043,6 +2121,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2068,6 +2147,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 200만원",
       "aid_types": [
         "living"
@@ -2095,6 +2175,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2120,6 +2201,7 @@
       "date_source": "none",
       "needs_review": true,
       "review_reason": "제목에 날짜가 없다. 학교 필드 2027-02-28",
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2145,6 +2227,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2170,6 +2253,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 100만원",
       "aid_types": [
         "tuition"
@@ -2197,6 +2281,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "연 800만원",
       "aid_types": [],
       "target_text": null,
@@ -2222,6 +2307,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 전액 or 생활비 350만원",
       "aid_types": [
         "tuition",
@@ -2250,6 +2336,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2275,6 +2362,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "학업장려금 월 70만원",
       "aid_types": [
         "living"
@@ -2302,6 +2390,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 400만원",
       "aid_types": [
         "living"
@@ -2329,6 +2418,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 연 200만원",
       "aid_types": [
         "living"
@@ -2356,6 +2446,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2381,6 +2472,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 300만원+학업보조금 월 50만원",
       "aid_types": [
         "tuition",
@@ -2409,6 +2501,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2434,6 +2527,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "학업장려금 200만원",
       "aid_types": [
         "living"
@@ -2461,6 +2555,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 200만원",
       "aid_types": [
         "tuition"
@@ -2488,6 +2583,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2513,6 +2609,7 @@
       "date_source": "none",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2538,6 +2635,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 250만원",
       "aid_types": [
         "living"
@@ -2565,6 +2663,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 연600만원",
       "aid_types": [
         "living"
@@ -2592,6 +2691,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 연600만원",
       "aid_types": [
         "living"
@@ -2619,6 +2719,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2644,6 +2745,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "등록금 전액",
       "aid_types": [
         "tuition"
@@ -2671,6 +2773,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 연 1200만원",
       "aid_types": [
         "living"
@@ -2698,6 +2801,7 @@
       "date_source": "field",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": "생활비 최대 100만원",
       "aid_types": [
         "living"
@@ -2725,6 +2829,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2750,6 +2855,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,
@@ -2775,6 +2881,7 @@
       "date_source": "title",
       "needs_review": false,
       "review_reason": null,
+      "closed_after": null,
       "amount_text": null,
       "aid_types": [],
       "target_text": null,

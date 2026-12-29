@@ -51,6 +51,8 @@ export type Notice = {
   image_only: boolean;
   needs_review: boolean;
   review_reason: string | null;
+  /** 날짜 후보가 서로 다를 때 그중 가장 늦은 날. 이날이 지나면 어느 쪽이 맞아도 끝난 글이다. 화면에 날짜로 쓰지 않는다. */
+  closed_after: string | null;
   removed: boolean;
   url: string;
   content_hash: string;

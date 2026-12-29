@@ -13,7 +13,7 @@ const toText = (html: string) =>
     .replace(/&nbsp;|\s+/g, " ")
     .trim();
 
-type Dates = Pick<Notice, "start_date" | "end_date" | "date_kind" | "date_source" | "needs_review" | "review_reason">;
+type Dates = Pick<Notice, "start_date" | "end_date" | "date_kind" | "date_source" | "needs_review" | "review_reason" | "closed_after">;
 
 /** 확실한 날짜만 채운다. 확인이 필요하면 날짜를 비우고 이유를 남겨 화면에 틀린 값이 나갈 길을 없앤다. */
 export function decideDates(title: string, postedOn: string, source: Source, field: string | null) {
@@ -28,6 +28,7 @@ export function decideDates(title: string, postedOn: string, source: Source, fie
     date_source: "none",
     needs_review: false,
     review_reason: null,
+    closed_after: null,
   };
   const review = (reason: string): Dates => ({ ...blank, needs_review: true, review_reason: reason });
 
@@ -44,7 +45,10 @@ export function decideDates(title: string, postedOn: string, source: Source, fie
   } else if (parsed.needsReview) {
     dates = review(`제목 날짜가 확실하지 않다: ${parsed.group}`);
   } else if (edate && edate !== parsed.end) {
-    dates = review(`제목 ${parsed.end}, 학교 필드 ${edate}`);
+    dates = {
+      ...review(`제목 ${parsed.end}, 학교 필드 ${edate}`),
+      closed_after: parsed.end && parsed.end > edate ? parsed.end : edate,
+    };
   } else {
     dates = {
       ...blank,

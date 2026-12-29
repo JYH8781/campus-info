@@ -26,7 +26,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
     : notice.date_kind === "event"
       ? `행사일 ${monthDay(notice.start_date ?? notice.end_date)}`
       : `${monthDay(notice.end_date)} 마감`;
-  const description = [date, notice.amount_text].filter(Boolean).join(" · ");
+  const description = [date, notice.target_text && `대상 ${notice.target_text}`, notice.amount_text].filter(Boolean).join(" · ");
   return {
     title: notice.title,
     description,
@@ -49,8 +49,8 @@ export default async function NoticePage(props: Props) {
   const isDeadline = notice.date_kind === "deadline";
   const report = reportUrl(notice.id);
   // 확인 필요 이유 같은 내부 값은 브라우저로 보내지 않는다.
-  const { id, category, subcategory, title, department, posted_at, start_date, end_date, date_kind, amount_text, aid_types, target_text, url } = notice;
-  const item: Item = { id, category, subcategory, title, department, posted_at, start_date, end_date, date_kind, amount_text, aid_types, target_text, url };
+  const { id, category, subcategory, title, department, posted_at, start_date, end_date, date_kind, closed_after, amount_text, aid_types, target_text, url } = notice;
+  const item: Item = { id, category, subcategory, title, department, posted_at, start_date, end_date, date_kind, closed_after, amount_text, aid_types, target_text, url };
 
   return (
     <article>

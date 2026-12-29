@@ -167,9 +167,10 @@ function Row({ item, today }: { item: Item; today: string | null }) {
         <span className="min-w-0">
           <span className="block text-[1.0625rem] leading-6 font-semibold">{item.title}</span>
           <span className="mt-1 block text-[0.9375rem]">
-            {dateLabel(item)}
+            {left && !item.end_date ? "날짜는 원문 확인" : dateLabel(item)}
             {left?.text === "오늘 마감" && <span className="font-semibold text-alert"> · 시각은 원문 확인</span>}
           </span>
+          {item.target_text && <span className="block text-[0.9375rem]">대상 {item.target_text}</span>}
           {item.amount_text && <span className="block text-[0.9375rem]">{item.amount_text}</span>}
           <span className="mt-1 block text-sm text-muted">{details}</span>
         </span>

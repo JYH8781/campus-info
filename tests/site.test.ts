@@ -6,7 +6,7 @@ import { daysUntil, endOfWeek, isStale, koreanToday } from "../lib/time.ts";
 
 const item = (id: string, over: Partial<Item> = {}): Item => ({
   id, category: "scholarship", subcategory: "교외", title: `장학 ${id}`, department: "학생지원팀", posted_at: "2026-12-20T10:00:00+09:00",
-  start_date: null, end_date: "2027-01-14", date_kind: "deadline", amount_text: null, aid_types: [], target_text: null, url: "https://example.com", ...over,
+  start_date: null, end_date: "2027-01-14", date_kind: "deadline", closed_after: null, amount_text: null, aid_types: [], target_text: null, url: "https://example.com", ...over,
 });
 const TODAY = "2026-12-30"; // 수요일
 const ids = (items: Item[]) => items.map((x) => x.id).join();
@@ -63,6 +63,18 @@ test("마감순으로 묶고 지난 글은 숨긴다", () => {
   assert.deepEqual(groups.map((g) => [g.key, ids(g.items)]), [["week", "today,sunday"], ["later", "event,later"], ["unknown", "unknown"]]);
   const all = groupItems(filterItems(items, { ...DEFAULT_FILTERS, past: true }, TODAY), "deadline", TODAY);
   assert.equal(all.at(-1)?.key, "past");
+});
+
+test("날짜가 서로 다른 글은 후보가 모두 지났을 때만 지난 글이다", () => {
+  const conflict = (closed_after: string) => item("x", { end_date: null, date_kind: "unknown", closed_after });
+  const keys = (x: Item, past = false) => groupItems(filterItems([x], { ...DEFAULT_FILTERS, past }, TODAY), "deadline", TODAY).map((g) => g.key);
+  assert.deepEqual(keys(conflict("2026-12-29")), []);
+  assert.deepEqual(keys(conflict("2026-12-29"), true), ["past"]);
+  assert.equal(remaining(conflict("2026-12-29"), TODAY)?.text, "마감 지남");
+  for (const date of [TODAY, "2027-01-10"]) {
+    assert.deepEqual(keys(conflict(date)), ["unknown"], date);
+    assert.equal(remaining(conflict(date), TODAY), null);
+  }
 });
 
 test("금액, 분류, 기간, 검색으로 거른다", () => {

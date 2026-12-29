@@ -31,6 +31,15 @@ test("552196: 제목과 학교 필드가 다르면 날짜를 싣지 않는다", 
   assert.doesNotMatch(n.title, /1\/9/);
 });
 
+test("날짜가 서로 다르면 더 늦은 날을 끝난 글 판단에만 남긴다", () => {
+  const n = build("551715", "2026-10-29", "[교내/국가] 교내장학금 신청 안내(11/30 마감)", "2026-12-07");
+  assert.deepEqual([n.end_date, n.closed_after, n.needs_review], [null, "2026-12-07", true]);
+  const later = build("552072", "2026-12-15", "[교외] 장학생 선발 안내(1/22 마감)", "2027-01-20");
+  assert.equal(later.closed_after, "2027-01-22");
+  const startOnly = build("551893", "2026-11-20", "[학자금대출] 사전신청 안내 (11/24~)", "2026-12-31");
+  assert.equal(startOnly.closed_after, null);
+});
+
 test("551893: 제목이 시작일만 말하면 마감일을 싣지 않는다", () => {
   const n = build("551893", "2026-11-20", "[학자금대출] 2027-1학기 학자금대출 사전신청 안내 (11/24~)", "2026-12-31");
   assert.equal(n.needs_review, true);
