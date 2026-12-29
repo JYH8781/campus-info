@@ -29,6 +29,16 @@ const closingDate = (item: Item) => item.end_date ?? item.closed_after;
 
 export const isPast = (item: Item, today: string) => (closingDate(item) ?? today) < today;
 
+const OLD_EVENT_DAYS = 60;
+
+/** 날짜를 모르는 채 올라온 지 60일이 지난 행사. 끝났다고 확인된 것은 아니라서 기본 목록에서만 숨긴다. */
+export const isOldUndatedEvent = (item: Item, today: string) =>
+  item.category === "event" &&
+  !item.end_date &&
+  !item.start_date &&
+  !item.closed_after &&
+  daysUntil(today, item.posted_at.slice(0, 10)) > OLD_EVENT_DAYS;
+
 const normalize = (text: string) => text.toLowerCase().replace(/\s+/g, "");
 
 function matchesAid(item: Item, aid: Aid) {
@@ -41,7 +51,7 @@ export function filterItems(items: Item[], filters: Filters, today: string): Ite
   const until = filters.when === "week" ? endOfWeek(today) : `${today.slice(0, 7)}-31`;
   return items.filter((item) => {
     if (filters.tab !== "all" && item.category !== filters.tab) return false;
-    if (!filters.past && isPast(item, today)) return false;
+    if (!filters.past && (isPast(item, today) || isOldUndatedEvent(item, today))) return false;
     if (filters.tab === "scholarship") {
       if (filters.kind !== "all" && kindOf(item.subcategory) !== filters.kind) return false;
       if (!matchesAid(item, filters.aid)) return false;

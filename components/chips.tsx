@@ -15,7 +15,7 @@ export function Chips<T extends string>(props: {
   return (
     <fieldset className="min-w-0">
       <legend className={strong ? "sr-only" : "mb-1 text-sm font-semibold text-muted"}>{legend}</legend>
-      <div className={strong ? "grid grid-cols-4 gap-1 rounded-xl bg-tint p-1" : "flex flex-wrap gap-2"}>
+      <div className={strong ? "grid auto-cols-fr grid-flow-col gap-1 rounded-xl bg-tint p-1" : "flex flex-wrap gap-2"}>
         {options.map((option) => (
           <label
             key={option.value}

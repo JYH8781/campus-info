@@ -77,6 +77,24 @@ test("날짜가 서로 다른 글은 후보가 모두 지났을 때만 지난 �
   }
 });
 
+test("날짜를 모르는 행사는 60일까지 보이고 61일째부터 기본 목록에서 숨는다", () => {
+  const undated = (posted: string, over: Partial<Item> = {}) =>
+    item("x", { category: "event", end_date: null, date_kind: "unknown", posted_at: `${posted}T23:00:00+09:00`, ...over });
+  const count = (x: Item, past = false) => filterItems([x], { ...DEFAULT_FILTERS, past }, TODAY).length;
+  const [day60, day61] = ["2026-10-31", "2026-10-30"];
+  assert.equal(count(undated(day60)), 1);
+  assert.equal(count(undated(day61)), 0);
+  // 끝난 것으로 다루지 않으므로 지난 일정이 아니라 원문 확인에 나온다.
+  assert.equal(count(undated(day61), true), 1);
+  assert.deepEqual(groupItems([undated(day61)], "deadline", TODAY).map((g) => g.key), ["unknown"]);
+  assert.equal(remaining(undated(day61), TODAY), null);
+  assert.equal(dateLabel(undated(day61)), "날짜 원문 확인");
+  // 장학금과, 시작일이나 후보 날짜가 있는 행사는 숨기지 않는다.
+  assert.equal(count(undated(day61, { category: "scholarship" })), 1);
+  assert.equal(count(undated(day61, { start_date: "2026-11-24", date_kind: "start_only" })), 1);
+  assert.equal(count(undated(day61, { closed_after: TODAY })), 1);
+});
+
 test("금액, 분류, 기간, 검색으로 거른다", () => {
   const items = [
     item("both", { aid_types: ["tuition", "living"], amount_text: "등록금 전액 및 생활비" }),

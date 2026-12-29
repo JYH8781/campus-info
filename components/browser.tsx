@@ -27,12 +27,12 @@ const WHENS: { value: When; label: string }[] = [
 const CATEGORY = { scholarship: "장학금", event: "행사", benefit: "혜택" };
 export const FILTER_KEY = "list-filters";
 
-function readFilters(search: string): Filters {
+function readFilters(search: string, tabs: typeof TABS): Filters {
   const params = new URLSearchParams(search);
   const pick = <T extends string>(key: string, options: { value: T }[], fallback: T) =>
     options.find((option) => option.value === params.get(key))?.value ?? fallback;
   return {
-    tab: pick("tab", TABS, "all"),
+    tab: pick("tab", tabs, "all"),
     aid: pick("aid", AIDS, "all"),
     kind: pick("kind", KINDS, "all"),
     when: pick("when", WHENS, "all"),
@@ -55,9 +55,12 @@ export function Browser({ items, builtOn }: { items: Item[]; builtOn: string }) 
   // 자바스크립트가 돌기 전에는 마지막 업데이트 날을 기준으로 지난 글만 뺀다.
   const today = now ?? builtOn;
   const [filters, setFilters] = useState(DEFAULT_FILTERS);
+  // 혜택이 한 건도 없으면 탭을 빼고, 들어오면 다시 보인다.
+  const hasBenefit = items.some((item) => item.category === "benefit");
+  const tabs = hasBenefit ? TABS : TABS.filter((tab) => tab.value !== "benefit");
 
   // 주소에 담긴 조건은 페이지를 만들 때 알 수 없어서 열린 뒤에 읽는다.
-  useEffect(() => setFilters(readFilters(window.location.search)), []);
+  useEffect(() => setFilters(readFilters(window.location.search, tabs)), [hasBenefit]);
 
   const change = (next: Partial<Filters>) => {
     const merged = { ...filters, ...next };
@@ -88,7 +91,7 @@ export function Browser({ items, builtOn }: { items: Item[]; builtOn: string }) 
             className="min-h-12 w-full rounded-xl border border-[#7c8881] px-4 text-base placeholder:text-muted"
           />
         </label>
-        <Chips strong legend="종류" name="tab" options={TABS} value={filters.tab} onChange={(tab) => change({ tab })} />
+        <Chips strong legend="종류" name="tab" options={tabs} value={filters.tab} onChange={(tab) => change({ tab })} />
         {filters.tab === "scholarship" && (
           <>
             <Chips legend="어디에 쓰는 돈" name="aid" options={AIDS} value={filters.aid} onChange={(aid) => change({ aid })} />
@@ -134,7 +137,7 @@ export function Browser({ items, builtOn }: { items: Item[]; builtOn: string }) 
       {groups.map((group) => (
         <Section key={group.key} group={group} today={now} eventsOnly={filters.tab === "event"} />
       ))}
-      {shown.length === 0 && <Empty filters={filters} reset={() => change(DEFAULT_FILTERS)} />}
+      {shown.length === 0 && <Empty reset={() => change(DEFAULT_FILTERS)} />}
     </>
   );
 }
@@ -179,12 +182,11 @@ function Row({ item, today }: { item: Item; today: string | null }) {
   );
 }
 
-function Empty({ filters, reset }: { filters: Filters; reset: () => void }) {
-  const benefit = filters.tab === "benefit" && !filters.query;
+function Empty({ reset }: { reset: () => void }) {
   return (
     <div className="mt-6 rounded-xl bg-tint px-4 py-8 text-center">
-      <p className="font-semibold">{benefit ? "아직 모은 혜택이 없어요." : "조건에 맞는 공지가 없어요."}</p>
-      {!benefit && <p className="mt-1 text-sm text-muted">검색어를 줄이거나 필터를 풀어 보세요.</p>}
+      <p className="font-semibold">조건에 맞는 공지가 없어요.</p>
+      <p className="mt-1 text-sm text-muted">검색어를 줄이거나 필터를 풀어 보세요.</p>
       <button type="button" onClick={reset} className="mt-4 min-h-11 cursor-pointer rounded-lg border border-pine px-4 font-semibold text-pine">
         전체 보기
       </button>
