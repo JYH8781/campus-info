@@ -1,0 +1,38 @@
+# 0단계 확인용. 손으로 실행할 때만 돈다.
+name: 0단계 확인
+
+on:
+  workflow_dispatch:
+
+jobs:
+  # 해외에 있는 GitHub 서버에서도 장학공지가 읽히는지 본다.
+  # 2026-12-31 18:00 ~ 2027-01-04 09:00의 실패는 판단 근거로 쓰지 않는다(학교의 해외 접속 차단).
+  collect:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm run check:list
+
+  # 자동 커밋이 Vercel 배포로 이어지는지 본다. 수집 성공 여부와 상관없이 돈다.
+  stamp:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm run check:stamp
+      - name: 시각을 커밋한다
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/index.html
+          git commit -m "chore: 0단계 시각 갱신"
+          git push
