@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --color-ink: #17211c;
+  --color-muted: #56625b;
+  --color-line: #dce2dd;
+  --color-tint: #f0f4f1;
+  --color-pine: #0b5d4b;
+  --color-alert: #b42318;
+  --color-alert-tint: #fdf0ee;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white text-ink antialiased;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-pine);
+    outline-offset: 2px;
+  }
+}

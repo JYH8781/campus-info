@@ -116,11 +116,11 @@
       "department": "학생지원팀",
       "posted_at": "2026-12-23T17:46:17+09:00",
       "start_date": null,
-      "end_date": null,
-      "date_kind": "unknown",
-      "date_source": "none",
-      "needs_review": true,
-      "review_reason": "제목 2027-01-09, 학교 필드 2027-01-10",
+      "end_date": "2027-01-10",
+      "date_kind": "deadline",
+      "date_source": "manual",
+      "needs_review": false,
+      "review_reason": null,
       "amount_text": "학업장려금 150만원",
       "aid_types": [
         "living"
@@ -469,11 +469,11 @@
       "department": "학생지원팀",
       "posted_at": "2026-12-15T14:34:36+09:00",
       "start_date": null,
-      "end_date": null,
-      "date_kind": "unknown",
-      "date_source": "none",
-      "needs_review": true,
-      "review_reason": "제목 2027-01-22, 학교 필드 2027-01-20",
+      "end_date": "2027-01-22",
+      "date_kind": "deadline",
+      "date_source": "manual",
+      "needs_review": false,
+      "review_reason": null,
       "amount_text": "생활비 400만원",
       "aid_types": [
         "living"

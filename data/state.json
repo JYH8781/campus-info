@@ -17,7 +17,8 @@
   },
   "sogang-552196": {
     "title": "00868ec1399fd946",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "overridden": true
   },
   "sogang-552190": {
     "title": "e1634673afdc1d58",
@@ -69,7 +70,8 @@
   },
   "sogang-552072": {
     "title": "ab42735ffcf58f79",
-    "checked": "2026-12-30"
+    "checked": "2026-12-30",
+    "overridden": true
   },
   "sogang-552071": {
     "title": "b3ae692cbd4d3c88",

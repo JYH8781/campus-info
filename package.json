@@ -7,9 +7,24 @@
     "node": "24.x"
   },
   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
     "collect": "NODE_EXTRA_CA_CERTS=certs/sectigo-ov-r36.pem node collector/main.ts",
     "test": "node --test \"tests/*.test.ts\"",
-    "check:list": "NODE_EXTRA_CA_CERTS=certs/sectigo-ov-r36.pem node scripts/check-list.ts",
-    "check:stamp": "node scripts/stamp.ts"
+    "check:list": "NODE_EXTRA_CA_CERTS=certs/sectigo-ov-r36.pem node scripts/check-list.ts"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
   }
 }

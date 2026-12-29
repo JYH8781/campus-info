@@ -100,7 +100,7 @@ function parseGroup(group: string, title: string, postedOn: string, source: Sour
     tokens.push(last);
   } else if (closing < 0 && /^\s*일?\s*[~–]/.test(tail)) {
     const start = nearest(first, postedOn);
-    return start && { kind: "start_only", start, end: null, needsReview: tokens.length > 1, group };
+    return start === null ? null : { kind: "start_only", start, end: null, needsReview: tokens.length > 1, group };
   }
 
   // 끝나는 날부터 정하고, 시작일은 그보다 앞선 가장 가까운 날로 한다.
